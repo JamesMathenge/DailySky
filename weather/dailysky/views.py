@@ -2,7 +2,7 @@ from django.shortcuts import render
 import requests
 
 def index(request):
-    api_key = "798323e2e951ddfb485397d14783cdfd"
+    api_key = "your_api_key_here"
     url = "https://api.openweathermap.org/data/2.5/weather?q={}&units=metric&appid={}"
 
     
